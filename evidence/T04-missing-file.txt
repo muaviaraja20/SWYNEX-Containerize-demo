@@ -1,0 +1,4 @@
+Checking file: working/synthetic/not-found.csv
+
+VALIDATION FAILED
+ERROR: File not found

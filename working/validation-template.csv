@@ -1,4 +1,5 @@
 test_id,test_case,expected,observed,pass_fail,evidence
 T01,Normal input,VALIDATION PASSED,VALIDATION PASSED,PASS,evidence/T01-normal.txt
-T02,Missing or empty input,Missing status detected,Row 2: Missing value in status,PASS,evidence/T02-missing.txt
-T03,Constraint violation,Negative duration rejected,Row 2: Negative duration,PASS,evidence/T03-negative-duration.txt
+T02,Missing status,Missing status detected,Row 2: Missing value in status,PASS,evidence/T02-missing.txt
+T03,Negative duration,Negative duration rejected,Row 2: Negative duration,PASS,evidence/T03-negative-duration.txt
+T04,Missing input file,File not found error,ERROR: File not found,PASS,evidence/T04-missing-file.txt
