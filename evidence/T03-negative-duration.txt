@@ -1,0 +1,4 @@
+Checking file: working/synthetic/negative-duration.csv
+
+VALIDATION FAILED
+ERROR: Row 2: Negative duration

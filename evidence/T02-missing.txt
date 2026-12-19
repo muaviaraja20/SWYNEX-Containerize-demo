@@ -1,0 +1,4 @@
+Checking file: working/synthetic/missing-status.csv
+
+VALIDATION FAILED
+ERROR: Row 2: Missing value in status
